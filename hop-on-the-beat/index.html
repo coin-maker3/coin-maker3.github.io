@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hop on the Beat: a one-tap rhythm game for Android</title>
+<meta name="description" content="A small ship flies round a ring of light. You tap on the beat to hop. 12 levels with their own tunes, 6 secret levels, a new run every day. Free on Google Play.">
+<meta property="og:title" content="Hop on the Beat: One-Tap Ring">
+<meta property="og:description" content="Tap on the beat. Hop, turn back and float round a ring of light. Free on Google Play.">
+<meta property="og:image" content="https://coin-maker3.github.io/hop-on-the-beat/banner.jpg">
+<meta property="og:url" content="https://coin-maker3.github.io/hop-on-the-beat/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#05070f; --ink:#eaf2ff; --soft:#b9c6e4; --teal:#40e8cc; --gold:#ffd65c; --red:#ff4d6a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(1200px 700px at 50% -10%, #0d1a33 0%, var(--bg) 60%); color:var(--ink);
+         font:17px/1.55 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+  main { max-width:980px; margin:0 auto; padding:48px 22px 64px; }
+  header { display:flex; gap:22px; align-items:center; }
+  header img { width:96px; height:96px; border-radius:22px; box-shadow:0 0 40px #40e8cc33; }
+  h1 { margin:0; font-size:clamp(2rem, 6vw, 3.2rem); letter-spacing:.06em; line-height:1.05; }
+  .tag { color:var(--soft); margin:6px 0 0; font-size:1.1rem; }
+  .play { display:inline-block; margin:28px 0 8px; padding:15px 28px; border-radius:14px; background:var(--teal);
+          color:#03121a; font-weight:700; text-decoration:none; font-size:1.1rem; }
+  .play:hover { filter:brightness(1.08); }
+  .small { color:var(--soft); font-size:.92rem; }
+  .video { margin:34px 0; aspect-ratio:16/9; border-radius:16px; overflow:hidden; background:#000; box-shadow:0 0 0 1px #ffffff14; }
+  .video iframe { width:100%; height:100%; border:0; display:block; }
+  .shots { display:grid; grid-template-columns:repeat(5, 1fr); gap:12px; }
+  .shots img { width:100%; border-radius:12px; box-shadow:0 0 0 1px #ffffff14; }
+  h2 { margin:44px 0 12px; font-size:1.35rem; }
+  ul { padding-left:1.2em; margin:0; }
+  li { margin:5px 0; }
+  li::marker { color:var(--gold); }
+  footer { margin-top:48px; color:var(--soft); font-size:.88rem; }
+  footer a { color:var(--soft); }
+  @media (max-width:700px) { .shots { grid-template-columns:repeat(2, 1fr); } .shots img:nth-child(5) { display:none; } header img { width:72px; height:72px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Hop on the Beat icon">
+    <div>
+      <h1>HOP ON<br>THE BEAT</h1>
+      <p class="tag">One tap. Tap on the beat.</p>
+    </div>
+  </header>
+
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.ali.neonorbit&amp;utm_source=site&amp;utm_medium=web">Get it free on Google Play</a>
+  <div class="small">Android. No purchases, no account, plays offline.</div>
+
+  <div class="video">
+    <iframe src="https://www.youtube-nocookie.com/embed/OoR2uu_mKYk" title="Hop on the Beat trailer" loading="lazy"
+      allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+
+  <div class="shots">
+    <img src="shot1.jpg" alt="One tap, on the beat: the ship hops the red shards" loading="lazy">
+    <img src="shot3.jpg" alt="12 levels, 12 tunes" loading="lazy">
+    <img src="shot4.jpg" alt="6 secret levels" loading="lazy">
+    <img src="shot5.jpg" alt="Wormholes throw you across the ring" loading="lazy">
+    <img src="shot8.jpg" alt="The level screen" loading="lazy">
+  </div>
+
+  <h2>What it is</h2>
+  <p>A small ship flies round a ring of light by itself. You tap on the beat. One tap makes it hop over the red shards; under a red roof you stay down. In some parts your tap turns the ship back instead.</p>
+  <ul>
+    <li>12 levels, each with its own tune and its own idea: flares from the star, a sweeping beam, a lap in the dark, a moon you must let pass, wormholes, gears that change your speed.</li>
+    <li>3 gems in every level. Full sets open 6 secret levels.</li>
+    <li>Dust Runs, a Daily Run (a new level every day, the same for everyone) and an Endless Run.</li>
+    <li>Best with sound. With the sound off, tap when the track flashes.</li>
+    <li>One small banner on the level screen only, never while you play. A short video plays only if you choose to watch one.</li>
+  </ul>
+
+  <footer>
+    Hop on the Beat was called Orbitra until December 2026. &nbsp;·&nbsp; <a href="/orbitra/privacy.html">Privacy policy</a>
+  </footer>
+</main>
+</body>
+</html>
